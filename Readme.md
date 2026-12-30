@@ -101,3 +101,11 @@ MIT License.
 
 Developed by [Alex Rotar](https://changepoints.net). 
 Building tools for the intersection of Behavioral Economics and ESG.
+
+<!-- NETWORK:START -->
+---
+
+### Part of the [funkaey.com Project Network](https://www.funkaey.com/projects)
+
+[TravelPear](https://github.com/Rage47/travelpear) · [FlipEye](https://flipeye.vercel.app) · [Nature's Pen](https://www.naturespen.com) · [NaturesPen DACH Lint](https://www.naturespen.com/ci-compliance) · [ChangePoints](https://cpweb-ebon.vercel.app) · [Chompy](https://chompy.de) · [WeeklyMark](https://store.funkaey.com)
+<!-- NETWORK:END -->
